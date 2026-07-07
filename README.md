@@ -87,7 +87,7 @@
 
 **Ingeniero de Software y Hardware**  
 Mobility as a Service SpA · Santiago  
-*Jul 2025 – Actualidad*  
+*Jul 2025 – Jul 2026*  
 IoT, RFID, Raspberry Pi, NestJS, MySQL, PM2
 
 **Desarrollador Full Stack**  
