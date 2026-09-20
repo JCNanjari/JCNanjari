@@ -180,7 +180,6 @@ Hospedapp es una plataforma SaaS diseñada para ayudar a hospedajes, hostales, c
 * jsPDF
 * XLSX
 
-### Lo que construí
 
 * Arquitectura frontend/backend
 * API REST
@@ -262,16 +261,6 @@ ParkUp es una solución de control de acceso vehicular que integra software back
 * Relés
 * Linux
 
-### Lo que construí
-
-* Backend de integración
-* Servicios en Raspberry Pi
-* Comunicación con dispositivos
-* Control de apertura
-* Manejo de eventos
-* Despliegue en terreno
-* Diagnóstico de red y conectividad
-* Ejecución de procesos con PM2/systemd
 
 ---
 
